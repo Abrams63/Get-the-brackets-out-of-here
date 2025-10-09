@@ -3,4 +3,4 @@ node_modules/
 .vscode-test/
 *.log
 dist/
-build/
+build/"package-lock.json" 
