@@ -1,6 +1,5 @@
 import * as vscode from 'vscode';
 
-// Define an enumeration (Enum) for reliable representation of coding styles
 export enum CodingStyle {
     KnR = 'K&R (Kernighan & Ritchie style)',
     Allman = 'Allman style',
